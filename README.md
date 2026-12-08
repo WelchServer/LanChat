@@ -6,7 +6,7 @@ V1.0:
   
   Enter Name (any name) and the IP address of the computer you would like to reach, that computer will need to do the same but with your IP address.
   
-  It is worth it to note that WelchServer's LanChat (as of v1.0.0) has no peer authentication or encryption so any reachable host that can talk to those ports can potentially interact with it and it is not to be trusted on public networks.
+  It is worth it to note that WelchServer's LanChat (as of v1.0.1) has no peer authentication or encryption so any reachable host that can talk to those ports can potentially interact with it and it is not to be trusted on public networks.
   
   LanChat does not currently perform integrity verification on transferred data, meaning any faults or errors in transfers may remain undetected by the software.
 
