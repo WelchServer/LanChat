@@ -10,7 +10,7 @@ V1.0:
   
   LanChat does not currently perform integrity verification on transferred data, meaning any faults or errors in transfers may remain undetected by the software.
 
-  The theoretical file transfer limit of this application is roughly 9.2 exabytes, so the real limit should remain your local network capabilities.
+  The theoretical file transfer limit of this application is roughly 9.2 exabytes (v1.0.1), so the real limit should remain your own limitations.
 
 
 
