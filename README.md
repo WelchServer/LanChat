@@ -1,8 +1,5 @@
 # LanChat
 A Local Area Network service that allows for basic no-nonsense message and file transfer over local/private IP addresses.
-
-V1.0:
-  Download the zip, unpack it, run LanChat.exe inside the folder.
   
   Enter Name (any name) and the IP address of the computer you would like to reach, that computer will need to do the same but with your IP address.
   
@@ -11,6 +8,16 @@ V1.0:
   LanChat does not currently perform integrity verification on transferred data, meaning any faults or errors in transfers may remain undetected by the software.
 
   The theoretical file transfer limit of this application is roughly 9.2 exabytes (v1.0.1), so the real limit should remain your own limitations.
+
+
+
+
+
+
+## Downloads
+
+- [LanChat v1.1.0 Beta for Windows x64](https://github.com/WelchServer/LanChat/releases/download/v1.1.0/LanChat.v1.1.0.BETA.exe): download and run the EXE. No unzip needed.
+- [Visual Studio project (SC.zip)](https://github.com/WelchServer/LanChat/releases/download/v1.1.0/LanChat.V1.1.0.BETA.SC.zip): use this archive to open the project in Visual Studio. GitHub’s automatic `Source code (zip)` is separate.
 
 
 
