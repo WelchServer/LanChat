@@ -1,4 +1,3 @@
-# LanChat
 ## Downloads
 
 - [LanChat v1.1.0 Beta for Windows x64](https://github.com/WelchServer/LanChat/releases/download/v1.1.0/LanChat.v1.1.0.BETA.exe): download and run the EXE. No unzip needed.
@@ -10,6 +9,7 @@
 
 
 
+# LanChat
 A Local Area Network service that allows for basic no-nonsense message and file transfer over local/private IP addresses.
   
   Enter Name (any name) and the IP address of the computer you would like to reach, that computer will need to do the same but with your IP address.
