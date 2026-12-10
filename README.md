@@ -1,9 +1,9 @@
 # Downloads
 ## Application
 - [LanChat v1.1.0 Beta for Windows x64](https://github.com/WelchServer/LanChat/releases/download/v1.1.0/LanChat.v1.1.0.BETA.exe): download and run the EXE. No unzip needed.
+- Any version prior to v1.1.0 will require an unzip. The application file (.exe) will need to be run inside the extracted folder with the other extracted files.
 ## Devs
 - [Visual Studio project (SC.zip)](https://github.com/WelchServer/LanChat/releases/download/v1.1.0/LanChat.V1.1.0.BETA.SC.zip): use this archive to open the project in Visual Studio. GitHub’s automatic `Source code (zip)` is separate.
-- Any version prior to v1.1.0 will require an unzip. The application file (.exe) will need to be run inside the extracted folder with the other extracted files.
 - .tar and .7z options for the source code are available on the releases page.
 
 
